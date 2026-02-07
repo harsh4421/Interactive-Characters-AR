@@ -1,0 +1,3134 @@
+- !<AssetCache>
+  AssetFiles:
+    {}
+  Assets:
+    []
+  SourceHash: c76514481f288ff2fff2570b2c5acab1
+  FileHash: 2141cf629b0d31ed1c8df4636c042d51
+  NativePackageItems:
+    - !<own> ad953786-3d3a-d6fe-296a-344e7a493993
+    - !<own> 7829b709-9177-4da2-e308-9bc593a7c6d7
+    - !<own> c15a92c1-01c6-775c-7876-38245f677968
+    - !<own> 785b87d9-e013-2707-17a9-21eeeef1c5a2
+    - !<own> 04f645ac-f490-7117-8004-1ca282a6d18c
+    - !<own> 6a4239ef-41eb-c4dc-bdf1-90b7fb61a332
+    - !<own> 74b1c2be-51ac-f953-f4bc-593e7f8078c2
+    - !<own> 0a11c34b-ba6d-dfcf-5be2-003d39587843
+    - !<own> 254dab38-fa03-355f-e641-9241c1c004f3
+    - !<own> c4cc5b14-b6fb-bc8b-9d07-41e28ba7ca2c
+    - !<own> 9aef0c3b-2357-aacf-76d4-17bf96137d03
+    - !<own> 0b235599-2889-a4ca-78ea-de87a198dfc7
+    - !<own> ca138ed7-1157-8b21-90c0-c560f3117ce9
+    - !<own> 1d6e6c50-b438-3869-ada2-077f45f07bc7
+    - !<own> 39cbb621-ecae-9310-0dd5-1acd67f25dc9
+    - !<own> 189e3da8-bffa-0b57-71a2-9aac0820f62c
+    - !<own> 0539aa5c-5185-151b-2b0f-302d394ad9d1
+    - !<own> 4d50bfa6-f16b-5a50-74f6-7dc0676e2e2c
+    - !<own> 6c5e7055-8ba9-2557-b2c2-29ed6d0c8901
+    - !<own> d62b77c8-f504-a0f6-afd7-3cba3d8d9bed
+- !<SceneObject/014020e0-674c-47c2-6d9c-e86b76142f12>
+  PrefabRemaps:
+    []
+  Name: right_hoodie_top_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 2.260596, y: 5.338629, z: 0.389500}
+    Rotation: {x: -178.039154, y: 1.732078, z: -89.918823}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<RenderMeshVisual/01c5d265-a159-4099-470b-5f415216a680>
+  PrefabRemaps:
+    []
+  Name: component_6
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 3c647552-09f4-4b57-98b2-5a14cf5eaba8
+  Mesh: !<reference> 63e0f2fe-af3e-4e9f-856c-514908821735
+  Skin: !<reference> 123ab213-ece0-4990-5c5d-c7f6aab5a571
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/02584903-12a7-4f77-4281-f0f873f2e1d1>
+  PrefabRemaps:
+    []
+  Name: right_forearm_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.719233, y: 0.000000, z: -0.000000}
+    Rotation: {x: 5.788627, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 8132c510-2245-4d78-5378-32f23bdaa9c1
+  Components:
+    []
+- !<AssetImportMetadata/04f645ac-f490-7117-8004-1ca282a6d18c>
+  ImportedAssetIds:
+    Texture: !<reference> 1e082dc9-d392-4980-b278-c92a77a6b979
+  ImporterName: FileTextureImporter
+  PrimaryAsset: !<reference> 1e082dc9-d392-4980-b278-c92a77a6b979
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/0539aa5c-5185-151b-2b0f-302d394ad9d1>
+  ImportedAssetIds:
+    ShaderGraph: !<reference> e9f8528d-3341-43fb-94cf-5035d3e4afb1
+  ImporterName: ShaderGraphPassImporter
+  PrimaryAsset: !<reference> e9f8528d-3341-43fb-94cf-5035d3e4afb1
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<RenderMeshVisual/06e1b2bb-5ae6-4706-6af0-9f08b2761f9f>
+  PrefabRemaps:
+    []
+  Name: component_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 5a1fe799-664a-4710-876d-327beeab7d4a
+  Mesh: !<reference> 485d70ef-0c02-4050-a6d2-daf50b8b078b
+  Skin: !<reference> cb82716c-cb4c-4e63-4ec0-cd20db666213
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/072a4678-3797-4d5e-4312-43f3ed8373b2>
+  PrefabRemaps:
+    []
+  Name: front_jacket_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.234174, y: -0.000114, z: 3.865570}
+    Rotation: {x: -7.506742, y: -0.000000, z: -89.972092}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/073fd20c-bd1c-4421-67d9-bf4ab1ca4602>
+  PrefabRemaps:
+    []
+  Name: left_leg_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 2.766141, y: 0.179201, z: -0.200078}
+    Rotation: {x: -13.394539, y: -18.437492, z: -78.156761}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d41a9383-7e76-4a63-6305-2b59bafc4049
+  Components:
+    []
+- !<SceneObject/09e03f55-0b2b-42d9-635a-da46a4324cd9>
+  PrefabRemaps:
+    []
+  Name: left_toe_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.144132, y: 0.000000, z: 0.000000}
+    Rotation: {x: 9.321831, y: -35.347687, z: -15.840135}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<AssetImportMetadata/0a11c34b-ba6d-dfcf-5be2-003d39587843>
+  ImportedAssetIds:
+    Texture: !<reference> 52ce65c3-78f5-4d27-a046-bf65802213c3
+  ImporterName: FileTextureImporter
+  PrimaryAsset: !<reference> 52ce65c3-78f5-4d27-a046-bf65802213c3
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/0aec0c3f-0bf4-46af-56b7-72750c3bed95>
+  PrefabRemaps:
+    []
+  Name: right_up_arm_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.970105, y: 0.000000, z: 0.000000}
+    Rotation: {x: 6.732056, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 81f985e9-a7a5-414a-7ec3-da52964aecbb
+  Components:
+    []
+- !<AssetImportMetadata/0b235599-2889-a4ca-78ea-de87a198dfc7>
+  ImportedAssetIds:
+    Material: !<reference> 020f85cd-8c61-4f40-b9cd-7ab98bfdeaf8
+  ImporterName: MaterialImporter
+  PrimaryAsset: !<reference> 020f85cd-8c61-4f40-b9cd-7ab98bfdeaf8
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/0bb57788-bb61-40b1-523d-3d342adbb668>
+  PrefabRemaps:
+    []
+  Name: right_hand_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.719233, y: 0.000000, z: -0.000000}
+    Rotation: {x: 8.067015, y: -20.041328, z: -12.841852}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/0c932da2-c99c-47ef-5c94-572aa60737ed>
+  PrefabRemaps:
+    []
+  Name: left_knee_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.963136, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 23.067556, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1e2831ad-85c7-4331-74cf-bcda398d87e2
+  Components:
+    []
+- !<SceneObject/0e3c9f7f-72fc-4ce2-6f8c-0fcc6cd634c7>
+  PrefabRemaps:
+    []
+  Name: left_foot_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.850249, y: 0.000000, z: 0.000000}
+    Rotation: {x: -21.844183, y: -60.664455, z: 9.690749}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 88a56740-0060-4619-5a2a-6c6f36e300c3
+  Components:
+    []
+- !<SceneObject/1036243b-395e-4739-67e2-e855f0cb8514>
+  PrefabRemaps:
+    []
+  Name: back_jacket_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.230134, y: 0.000112, z: -4.120349}
+    Rotation: {x: -7.506742, y: -0.000000, z: -89.972092}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<Skin/123ab213-ece0-4990-5c5d-c7f6aab5a571>
+  PrefabRemaps:
+    []
+  Name: component_10
+  Enabled: true
+  skinBones:
+    Body_GEO: !<reference> c38c3747-1ba3-4199-5c89-1574e17df02e
+    Dreamy_FOX_GEO_ALL_GRP: !<reference> 4263017e-0557-405e-6423-ca77645401ac
+    Dreamy_Fox_ROOT_JNT: !<reference> dc3eb0a9-6136-4620-70fc-d6a03469ad98
+    Fox: !<reference> 148ad95f-df3f-4983-6a1d-dbbd1cdb59d5
+    Hat1_GEO: !<reference> ff048c2b-22c2-4323-6cf7-e9e941835e54
+    Jacket_GEO: !<reference> f3c5313a-49da-466d-4ec6-52cf540f2473
+    back_jacket_01_JNT: !<reference> a4d67037-2ee0-4696-642c-e30f89380041
+    front_jacket_01_JNT: !<reference> fac3e714-9b45-49c3-5799-4ff8c571ea5d
+    head_GEO: !<reference> 5f4d98ca-22c9-4345-77c7-8949a37a204a
+    head_JNT: !<reference> 337b977b-549b-4f61-401d-38d730c2ecf0
+    hips_JNT: !<reference> 79051b95-b2a0-4862-5ea0-01976f1ae193
+    hoodie_top_JNT: !<reference> 216b33e3-52e4-43b1-6211-49ad87203543
+    left_clavicle_JNT: !<reference> fbbcc9ac-e151-4ca2-711c-26080d069a4f
+    left_ear_01_JNT: !<reference> 61d29083-2811-40e5-6fe9-66733c7462ba
+    left_ear_02_JNT: !<reference> 6d9ca354-2173-49d3-6c95-018d05fe4709
+    left_ear_03_JNT: !<reference> 8a9fd9b8-3153-444f-5363-4af3e83b0e88
+    left_ear_04_JNT: !<reference> d258dc07-1905-4f5f-6699-fc8dd39c6e61
+    left_elbow_JNT: !<reference> 86519e99-ab8b-4beb-6dba-00b464e97d03
+    left_foot_JNT: !<reference> 0e3c9f7f-72fc-4ce2-6f8c-0fcc6cd634c7
+    left_forearm_JNT: !<reference> bcf7d427-4aea-4d2d-6b33-40984f131879
+    left_hand_JNT: !<reference> 4fefb633-c464-4d55-4944-84d1a2bd60f5
+    left_hoodie_top_JNT: !<reference> db96e9b5-1e53-4008-5db4-5cc7424fbd7f
+    left_jacket_01_JNT: !<reference> 555ad466-cc77-41bb-630c-e00f911a6013
+    left_jacket_02_JNT: !<reference> 2e0a695d-4a54-40c5-4235-5958ad04831a
+    left_jacket_03_JNT: !<reference> ff69920e-622c-4cea-4361-e7c878522056
+    left_knee_01_JNT: !<reference> 39e97541-15c0-4885-7a82-d49d67086b89
+    left_knee_02_JNT: !<reference> d680156d-965d-415a-734b-2470e92d2cba
+    left_leg_01_JNT: !<reference> 92e93c83-3a2f-481e-6a0f-8d2006ed2cd1
+    left_leg_02_JNT: !<reference> f09fddae-1bac-4f91-6c81-b7b333748353
+    left_shoulder_JNT: !<reference> ad56b269-59e3-4296-6634-07e040878036
+    left_toe_JNT: !<reference> 88a56740-0060-4619-5a2a-6c6f36e300c3
+    left_up_arm_JNT: !<reference> 3a68c8aa-3d87-41cc-532f-be1c97d2f392
+    neck_JNT: !<reference> 40cde9a7-648b-4305-777b-39028b2bd199
+    nose_01_JNT: !<reference> eddf522e-2271-42fb-7e65-4ced0f739ac2
+    nose_02_JNT: !<reference> f9ef67f6-6a47-46a8-4ed3-517409412fd4
+    nose_03_JNT: !<reference> 9503962f-a0ea-4c70-43fe-483dc1611df0
+    nose_GEO: !<reference> 62b8e6de-4368-4714-4032-f6e549773c6a
+    right_clavicle_JNT: !<reference> c3f36f99-170d-40df-5d23-b987c3b5ec7b
+    right_ear_01_JNT: !<reference> cc076e32-547b-4cec-678a-eabece9a6f7b
+    right_ear_02_JNT: !<reference> f103bf3c-ceec-4395-7850-4f8e4bf86389
+    right_ear_03_JNT: !<reference> c50e8bd8-ea49-4984-7160-9edd05313d03
+    right_ear_04_JNT: !<reference> 2319d351-0dc2-4052-78e8-4e4a37252441
+    right_elbow_JNT: !<reference> 81f985e9-a7a5-414a-7ec3-da52964aecbb
+    right_foot_JNT: !<reference> ac07fd1c-1562-4d77-581f-481a55db0d80
+    right_forearm_JNT: !<reference> 02584903-12a7-4f77-4281-f0f873f2e1d1
+    right_hand_JNT: !<reference> 8132c510-2245-4d78-5378-32f23bdaa9c1
+    right_hoodie_top_JNT: !<reference> 014020e0-674c-47c2-6d9c-e86b76142f12
+    right_jacket_01_JNT: !<reference> 72ca6f90-4269-49b4-6537-3fa18c0f450c
+    right_jacket_02_JNT: !<reference> dcd4496c-a9e0-4934-7f00-55140566826e
+    right_jacket_03_JNT: !<reference> 15b4ba00-1ce7-4cbd-59a4-fc17917bc3a9
+    right_knee_01_JNT: !<reference> 9d731e7e-5f41-49e7-5102-f511d208e2a7
+    right_knee_02_JNT: !<reference> b8caa0d4-919f-4bd2-6a60-3b6398226921
+    right_leg_01_JNT: !<reference> 8b4c61bf-22e8-4075-6e66-8546d9afe885
+    right_leg_02_JNT: !<reference> 5d3f06ec-a70f-4ee7-70ed-0a17f0a22882
+    right_shoulder_JNT: !<reference> 854da13e-99a4-4c89-43a7-c34fd4f227b3
+    right_toe_JNT: !<reference> 5a356b74-3735-49d1-6c5f-1e5f83319b28
+    right_up_arm_JNT: !<reference> 0aec0c3f-0bf4-46af-56b7-72750c3bed95
+    spine_01_JNT: !<reference> a5fd002d-9fea-44ea-67ce-2d37c0d24e51
+    spine_02_JNT: !<reference> b366aada-f25a-4026-761c-f3984a700427
+    spine_03_JNT: !<reference> a9263658-526e-4aa3-43c5-e4652459e6d5
+    spine_03_JNT_2: !<reference> a3f248cf-1e25-45d6-6034-a8b26a81dcdc
+    spine_04_JNT: !<reference> a6f04f52-eaac-420b-60ac-d5c4d190e1ad
+    tail_01_JNT: !<reference> b353bde8-5036-4b0e-50c9-2434a85cd2d7
+    tail_02_JNT: !<reference> 90b81442-88bd-4184-5925-545952b6e80d
+    tail_03_JNT: !<reference> 8142863d-7c6e-4ef6-5bd6-32809703b1b8
+    tail_04_JNT: !<reference> ce5cf2c5-0694-4d37-6e40-cc4a34f7d97c
+    tail_05_JNT: !<reference> 22563500-899e-41cb-5eea-388836f34a74
+    tail_06_JNT: !<reference> baba35be-5749-4dc1-4eec-62e1da3b4e6c
+    tail_07_JNT: !<reference> a6c09a93-6d6f-4560-4118-c33ab5b13ed4
+    tail_08_JNT: !<reference> 9dacb6d7-c340-443d-6731-6ec5b667b717
+    tail_09_JNT: !<reference> 4f48ac68-0762-4091-731a-cc8e2b835c7f
+    tail_10_JNT: !<reference> 3075efac-69b1-4e2a-62f1-a7d26557d911
+    tail_11_JNT: !<reference> 9e348f4f-a67c-42a2-53aa-319aab66e698
+- !<SceneObject/14688cb9-6569-4c47-4c13-29592b709b06>
+  PrefabRemaps:
+    []
+  Name: tail_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: -0.676985, z: -3.730481}
+    Rotation: {x: 110.146790, y: 84.298233, z: 110.492332}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> fcd6fc57-b27e-487b-7b03-bccd723317aa
+  Components:
+    []
+- !<SceneObject/148ad95f-df3f-4983-6a1d-dbbd1cdb59d5>
+  PrefabRemaps:
+    []
+  Name: Fox
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> dc3eb0a9-6136-4620-70fc-d6a03469ad98
+    - !<own> 4263017e-0557-405e-6423-ca77645401ac
+  Components:
+    - !<own> 123ab213-ece0-4990-5c5d-c7f6aab5a571
+    - !<own> a989705c-078e-42f5-710d-5f21611ea2a7
+- !<SceneObject/148b516d-0337-4a27-485f-9cd47a9e4cae>
+  PrefabRemaps:
+    []
+  Name: left_forearm_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.719233, y: 0.000000, z: -0.000000}
+    Rotation: {x: 0.037128, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> b9732b69-3607-422f-561a-0a40c506f969
+  Components:
+    []
+- !<SceneObject/150a501e-1c55-4c41-4d89-9a9e1f470a74>
+  PrefabRemaps:
+    []
+  Name: right_ear_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -2.513352, y: 0.000001, z: -0.000000}
+    Rotation: {x: -0.568501, y: -6.994196, z: 11.422152}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 7cb6d835-7c24-4003-4316-2ad7b9860758
+  Components:
+    []
+- !<SceneObject/15b4ba00-1ce7-4cbd-59a4-fc17917bc3a9>
+  PrefabRemaps:
+    []
+  Name: right_jacket_03_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.863302, y: 5.280466, z: -0.078695}
+    Rotation: {x: 172.493256, y: 0.000000, z: -89.972092}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/177e511d-9da2-4a71-7a7b-922ade12324e>
+  PrefabRemaps:
+    []
+  Name: left_foot_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.850249, y: 0.000000, z: 0.000000}
+    Rotation: {x: -21.844183, y: -60.664455, z: 9.690750}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 09e03f55-0b2b-42d9-635a-da46a4324cd9
+  Components:
+    []
+- !<AssetImportMetadata/189e3da8-bffa-0b57-71a2-9aac0820f62c>
+  ImportedAssetIds:
+    .hidden/body: !<reference> a7d47855-5eb0-4a23-a5a3-36203c287a3b
+    .hidden/white: !<reference> a3c9b3db-8906-427b-aa39-7b72ff78beb6
+    0373a196c0b1777f: !<reference> c50e8bd8-ea49-4984-8e9f-6122facec2fc
+    04cc8845b9477e7b: !<reference> 5a356b74-3735-49d1-93a0-e1a07cce64d7
+    0a1fd7ac6b40984f: !<reference> 02584903-12a7-4f77-bd7e-0f078c0d1e2e
+    0c23bb69fb06c4af: !<reference> f9ef67f6-6a47-46a8-b12c-ae8bf6bed02b
+    0ca9bddc4729f597: !<reference> cc076e32-547b-4cec-9875-154131659084
+    133f8fc014b76bb5: !<reference> ac07fd1c-1562-4d77-a7e0-b7e5aa24f27f
+    156d32d35b7f6b8b: !<reference> 40cde9a7-648b-4305-8884-c6fd74d42e66
+    1a4f7068d5e87324: !<reference> 8142863d-7c6e-4ef6-a429-cd7f68fc4e47
+    1b69302a3c160aba: !<reference> a6f04f52-eaac-420b-9f53-2a3b2e6f1e52
+    1cc254e1132a625c: !<reference> eddf522e-2271-42fb-819a-b312f08c653d
+    297fa5fac3e55c4b: !<reference> ff69920e-622c-4cea-bc9e-183787addfa9
+    2ac3d5f8b1f7a132: !<reference> 4263017e-0557-405e-9bdc-35889babfe53
+    2df722c9dba97e52: !<reference> 9e348f4f-a67c-42a2-ac55-ce6554991967
+    2dfd4e59f8fac6d1: !<reference> 0aec0c3f-0bf4-46af-a948-8d8af3c4126a
+    362084022f1e88a5: !<reference> 6d9ca354-2173-49d3-936a-fe72fa01b8f6
+    3b6c6f64f1860f00: !<reference> dcd4496c-a9e0-4934-80ff-aaebfa997d91
+    3ddb12228d5a5855: !<reference> f3c5313a-49da-466d-b139-ad30abf0db8c
+    3e11471df6bec98d: !<reference> 22563500-899e-41cb-a115-c777c90cb58b
+    3faa685f894ac067: !<reference> b366aada-f25a-4026-89e3-0c67b58ffbd8
+    4071e94a46a2b888: !<reference> 5d3f06ec-a70f-4ee7-8f12-f5e80f5dd77d
+    45118ed833b3f0a9: !<reference> db96e9b5-1e53-4008-a24b-a338bdb04280
+    467777e3b8989bec: !<reference> dc3eb0a9-6136-4620-8f03-295fcb965267
+    48f958eb7499ffb4: !<reference> ce5cf2c5-0694-4d37-91bf-33b5cb082683
+    4ccf349b1104c9c2: !<reference> a3f248cf-1e25-45d6-9fcb-574d957e2323
+    4fbe509ac4c7000e: !<reference> 555ad466-cc77-41bb-9cf3-1ff06ee59fec
+    54a72a3d3f19b1c9: !<reference> f09fddae-1bac-4f91-937e-484ccc8b7cac
+    56e815de34abed31: !<reference> 15b4ba00-1ce7-4cbd-a65b-03e86e843c56
+    5f74caf001fa3732: !<reference> fac3e714-9b45-49c3-a866-b0073a8e15a2
+    603432714de8d014: !<reference> 4fefb633-c464-4d55-b6bb-7b2e5d429f0a
+    66780cf3a4dcb2b8: !<reference> 148ad95f-df3f-4983-95e2-2442e324a62a
+    681f281ea5c46506: !<reference> ea08d1d9-9836-4c48-a67a-daa84239e905
+    6986d9c45d16de77: !<reference> 81f985e9-a7a5-414a-813c-25ad69b51344
+    6d6a4c22856139a1: !<reference> a4d67037-2ee0-4696-9bd3-1cf076c7ffbe
+    6e351b8c3ae828ce: !<reference> 2e0a695d-4a54-40c5-bdca-a6a752fb7ce5
+    6e5cfeea8e1e9c86: !<reference> a5fd002d-9fea-44ea-9831-d2c83f2db1ae
+    76a6662bc912030a: !<reference> 86519e99-ab8b-4beb-9245-ff4b9b1682fc
+    8027fe47a60bc46c: !<reference> a6c09a93-6d6f-4560-bee7-3cc54a4ec12b
+    89c1f4daeba663a8: !<reference> d680156d-965d-415a-8cb4-db8f16d2d345
+    8f122c3b388386a4: !<reference> 88a56740-0060-4619-a5d5-9390c91cff3c
+    8f9ac89fbca72a54: !<reference> c38c3747-1ba3-4199-a376-ea8b1e820fd1
+    92ea7b5e5402cfd5: !<reference> 014020e0-674c-47c2-9263-179489ebd0ed
+    974419335fca7805: !<reference> d258dc07-1905-4f5f-9966-03722c63919e
+    9790fb37a9c369af: !<reference> 216b33e3-52e4-43b1-9dee-b65278dfcabc
+    9b38e3478fcc8fa6: !<reference> d5351988-9a33-4629-af45-ea7ee4f43236
+    9f1f7a3a05c3b9ce: !<reference> 3075efac-69b1-4e2a-9d0e-582d9aa826ee
+    9fc3b841123da099: !<reference> 5f4d98ca-22c9-4345-8838-76b65c85dfb5
+    BaseLayer: !<reference> 1334bbab-2b12-43c9-bbd5-da0241c83fb7
+    Materials/body: !<reference> 99868a8d-b337-4b16-adab-149339df4821
+    Materials/body|body|GraphPassInfo: !<reference> 06dcd224-febb-4220-8111-dd86b8633102
+    Materials/hat: !<reference> 2b944c5c-8ec3-475e-9194-c62854c98a99
+    Materials/hat|hat|GraphPassInfo: !<reference> 6ba0e600-320f-4db8-8e6a-4a24f6513039
+    Materials/head: !<reference> 4148f536-a597-4bff-91b0-5b7f9ff28f34
+    Materials/head|head|GraphPassInfo: !<reference> 238097c3-1903-4c0d-803f-267961de47db
+    Materials/jacket: !<reference> a5fd9fa7-e071-4a93-9fbc-4b98b84f284d
+    Materials/jacket|jacket|GraphPassInfo: !<reference> 86e1a066-a3d6-447f-a886-517c5a27adf6
+    Materials/nose: !<reference> 3c647552-09f4-4b57-98b2-5a14cf5eaba8
+    Materials/nose|nose|GraphPassInfo: !<reference> 2f0196ea-4913-4786-a08c-3eba3e1ee182
+    Meshes/Body_GEO: !<reference> 4adabfde-5360-4224-9075-ee63ac39f5d3
+    Meshes/Hat1_GEO: !<reference> 485d70ef-0c02-4050-a6d2-daf50b8b078b
+    Meshes/Jacket_GEO: !<reference> 221d33a7-cd0b-49c6-837d-654c1f96bfaf
+    Meshes/head_GEO: !<reference> 1ab61ee1-1d44-4f40-a054-91ccf85be909
+    Meshes/nose_GEO: !<reference> 63e0f2fe-af3e-4e9f-856c-514908821735
+    Scene: !<reference> 20acbe16-d221-4a8d-b9f0-3ca5f9dff017
+    a0a2768c386e755b: !<reference> 01c5d265-a159-4099-b8f4-a0beade9597f
+    a1276707fda05fad: !<reference> ad56b269-59e3-4296-99cb-f81fbf787fc9
+    a24dffdf42815458: !<reference> 61d29083-2811-40e5-9016-998cc38b9d45
+    a4636e7099cec8b4: !<reference> 0e3c9f7f-72fc-4ce2-9073-f0339329cb38
+    a723f17c2617dd45: !<reference> 72ca6f90-4269-49b4-9ac8-c05e73f0baf3
+    a831e487a5d69686: !<reference> 79051b95-b2a0-4862-a15f-fe6890e51e6c
+    af79341280ffb8d8: !<reference> 39e97541-15c0-4885-857d-2b6298f79476
+    b0348afbd3e2e565: !<reference> 9503962f-a0ea-4c70-bc01-b7c23e9ee20f
+    b1c290430ca598fb: !<reference> 90b81442-88bd-4184-a6da-aba6ad4917f2
+    b1c4ee68836871e7: !<reference> 3a68c8aa-3d87-41cc-acd0-41e3682d0c6d
+    b3d88502292204ba: !<reference> b8caa0d4-919f-4bd2-959f-c49c67dd96de
+    b4b63f38a47b092a: !<reference> 8b4c61bf-22e8-4075-9199-7ab92650177a
+    b50db859fe4e1a89: !<reference> baba35be-5749-4dc1-b113-9d1e25c4b193
+    bdb6248a4ac7755e: !<reference> bcf7d427-4aea-4d2d-94cc-bf67b0ece786
+    bf347ab9091a621e: !<reference> 8a9fd9b8-3153-444f-ac9c-b50c17c4f177
+    c11229a244c4289f: !<reference> 2319d351-0dc2-4052-8717-b1b5c8dadbbe
+    c97573dc6c3bae9b: !<reference> a9263658-526e-4aa3-bc3a-1b9adba6192a
+    ca145308613d6fc5: !<reference> b04d55f4-5621-40c9-9d77-c4a40107d2a4
+    cbbc6c6b9cf266c2: !<reference> b353bde8-5036-4b0e-af36-dbcb57a32d28
+    d211f2781e162b49: !<reference> 92e93c83-3a2f-481e-95f0-72dff912d32e
+    d25603684e4b499f: !<reference> f103bf3c-ceec-4395-87af-b071b4079c76
+    d31bb4930027f853: !<reference> 8132c510-2245-4d78-ac87-cd0dc425563e
+    d56449042852e538: !<reference> a989705c-078e-42f5-8ef2-a0de9ee15d58
+    d98d4b12f2eb43a5: !<reference> 9d731e7e-5f41-49e7-aefd-0aee2df71d58
+    dd2a70f868325dce: !<reference> c3f36f99-170d-40df-a2dc-46783c4a1384
+    de59670cf04b6e8f: !<reference> 98fde2d2-d924-4e61-8ff9-b84f9618dc7d
+    de632fb8a1ffe12a: !<reference> 9dacb6d7-c340-443d-98ce-913a499848e8
+    e19c5bef0edc93f3: !<reference> ff048c2b-22c2-4323-9308-1616be7ca1ab
+    e66f25ad2366abfa: !<reference> 123ab213-ece0-4990-a3a2-3809554a5a8e
+    ead2993278f18aa2: !<reference> fbbcc9ac-e151-4ca2-8ee3-d9f7f2f965b0
+    f0489280b15ca6b5: !<reference> 337b977b-549b-4f61-bfe2-c728cf3d130f
+    f6adcbf4326bf4af: !<reference> 62b8e6de-4368-4714-bfcd-091ab688c395
+    f6f0586b3c83c7cd: !<reference> 4f48ac68-0762-4091-8ce5-3371d47ca380
+    f73f13e8f1de9f19: !<reference> 854da13e-99a4-4c89-bc58-3cb02b0dd84c
+  ImporterName: FbxImporter
+  PrimaryAsset: !<reference> 20acbe16-d221-4a8d-b9f0-3ca5f9dff017
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> de3b05df-02cd-47c4-ba36-53aeddd42b2f
+  DependentFiles:
+    []
+  ImporterSettings: !<FbxImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategory
+    PersistentIdGenerationAlgorithm: DescriptorBased
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangentsAndBinormals: true
+    RegenerateTangentsAndBinormals: false
+    RegenerateNormalsForSkinnedMeshes: true
+    ImportBlendShapeAnimation: true
+    ImportVertexAnimation: true
+    GeneratePivots: true
+    TriangulateNURBS: true
+    UseLegacyFbxLoader: false
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<SingleCompressionSettings>
+        CompressorName: None
+        CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+      Performance Compression: !<SingleCompressionSettings>
+        CompressorName: Performance
+        CompressionSettings: !<TextureCompressionSettings>
+          Level: Medium
+    ExtensionMappings:
+      mesh: None Compression
+      jpg: Performance Compression
+    Overrides:
+      {}
+- !<SceneObject/1bbe4a72-1f95-4a1d-594a-7dad305ec726>
+  PrefabRemaps:
+    []
+  Name: tail_10_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.799202, y: -0.000000, z: 0.000000}
+    Rotation: {x: 3.017879, y: -2.190082, z: -14.314964}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> fbd6982e-0021-4787-549a-2e96283f0310
+  Components:
+    []
+- !<AssetImportMetadata/1d6e6c50-b438-3869-ada2-077f45f07bc7>
+  ImportedAssetIds:
+    Material: !<reference> b71931b5-bdb2-4a68-9305-2de5e0596308
+  ImporterName: MaterialImporter
+  PrimaryAsset: !<reference> b71931b5-bdb2-4a68-9305-2de5e0596308
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/1e2831ad-85c7-4331-74cf-bcda398d87e2>
+  PrefabRemaps:
+    []
+  Name: left_knee_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.850249, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 177e511d-9da2-4a71-7a7b-922ade12324e
+  Components:
+    []
+- !<SceneObject/216b33e3-52e4-43b1-6211-49ad87203543>
+  PrefabRemaps:
+    []
+  Name: hoodie_top_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 8.325761, y: -0.015119, z: 2.862144}
+    Rotation: {x: 0.324232, y: 0.374192, z: -89.991333}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/22563500-899e-41cb-5eea-388836f34a74>
+  PrefabRemaps:
+    []
+  Name: tail_05_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.803617, y: 0.000000, z: -0.000000}
+    Rotation: {x: 2.199206, y: 4.740990, z: -13.075045}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> baba35be-5749-4dc1-4eec-62e1da3b4e6c
+  Components:
+    []
+- !<SceneObject/2319d351-0dc2-4052-78e8-4e4a37252441>
+  PrefabRemaps:
+    []
+  Name: right_ear_04_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -1.445238, y: -0.055345, z: -0.015518}
+    Rotation: {x: 0.000000, y: 0.000000, z: -82.793938}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<AssetImportMetadata/254dab38-fa03-355f-e641-9241c1c004f3>
+  ImportedAssetIds:
+    Texture: !<reference> f2a65a30-9c9d-4443-b2c7-e1b6fd8f6d67
+  ImporterName: FileTextureImporter
+  PrimaryAsset: !<reference> f2a65a30-9c9d-4443-b2c7-e1b6fd8f6d67
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/26197531-2a52-4a5a-6116-a9fc9e4507dc>
+  PrefabRemaps:
+    []
+  Name: tail_05_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.803617, y: 0.000000, z: -0.000000}
+    Rotation: {x: 2.199206, y: 4.740990, z: -13.075044}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> cabc18b1-d458-48ed-60c1-64cced325612
+  Components:
+    []
+- !<SceneObject/2a61d8b1-e2fd-47c9-5f69-89faf25dbff9>
+  PrefabRemaps:
+    []
+  Name: tail_07_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.806688, y: 0.000000, z: -0.000000}
+    Rotation: {x: 2.809615, y: -0.325933, z: -23.161226}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 42d3e2e9-d74c-4725-75ba-955cb0d684b9
+  Components:
+    []
+- !<SceneObject/2d724539-0f09-4c57-61c1-6da87b79f10c>
+  PrefabRemaps:
+    []
+  Name: right_knee_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.835926, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 4be19522-fff9-499b-6943-ecb9a84d90de
+  Components:
+    []
+- !<SceneObject/2e0a695d-4a54-40c5-4235-5958ad04831a>
+  PrefabRemaps:
+    []
+  Name: left_jacket_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.621499, y: -3.657155, z: -3.243694}
+    Rotation: {x: -7.506743, y: -0.000000, z: -89.972092}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/3075efac-69b1-4e2a-62f1-a7d26557d911>
+  PrefabRemaps:
+    []
+  Name: tail_10_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.799202, y: -0.000000, z: 0.000000}
+    Rotation: {x: 3.017879, y: -2.190082, z: -14.314964}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9e348f4f-a67c-42a2-53aa-319aab66e698
+  Components:
+    []
+- !<SceneObject/337b977b-549b-4f61-401d-38d730c2ecf0>
+  PrefabRemaps:
+    []
+  Name: head_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.073783, y: -0.000000, z: -0.000000}
+    Rotation: {x: 15.431093, y: -2.959146, z: -0.046664}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 61d29083-2811-40e5-6fe9-66733c7462ba
+    - !<own> db96e9b5-1e53-4008-5db4-5cc7424fbd7f
+    - !<own> 216b33e3-52e4-43b1-6211-49ad87203543
+    - !<own> 014020e0-674c-47c2-6d9c-e86b76142f12
+    - !<own> eddf522e-2271-42fb-7e65-4ced0f739ac2
+    - !<own> cc076e32-547b-4cec-678a-eabece9a6f7b
+  Components:
+    []
+- !<RenderMeshVisual/35c02723-6103-4f06-7789-00f1c4f147f7>
+  PrefabRemaps:
+    []
+  Name: component_2
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 437c2421-7a98-4e91-8348-7c798978a729
+  Mesh: !<reference> 4adabfde-5360-4224-9075-ee63ac39f5d3
+  Skin: !<reference> cb82716c-cb4c-4e63-4ec0-cd20db666213
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/38525170-488f-40d9-7909-575f08198134>
+  PrefabRemaps:
+    []
+  Name: right_clavicle_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.715343, y: 2.392349, z: -0.060550}
+    Rotation: {x: -166.371277, y: -14.551223, z: -76.687813}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 4fedd0d2-9bd5-4ab8-509d-26f4fa9e4a53
+  Components:
+    []
+- !<AssetImportMetadata/39cbb621-ecae-9310-0dd5-1acd67f25dc9>
+  ImportedAssetIds:
+    Material: !<reference> 437c2421-7a98-4e91-8348-7c798978a729
+  ImporterName: MaterialImporter
+  PrimaryAsset: !<reference> 437c2421-7a98-4e91-8348-7c798978a729
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/39e97541-15c0-4885-7a82-d49d67086b89>
+  PrefabRemaps:
+    []
+  Name: left_knee_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.963136, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 23.067554, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d680156d-965d-415a-734b-2470e92d2cba
+  Components:
+    []
+- !<SceneObject/3a68c8aa-3d87-41cc-532f-be1c97d2f392>
+  PrefabRemaps:
+    []
+  Name: left_up_arm_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.970105, y: 0.000000, z: 0.000000}
+    Rotation: {x: -0.606054, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 86519e99-ab8b-4beb-6dba-00b464e97d03
+  Components:
+    []
+- !<SceneObject/3ebc1f7e-fc22-414b-5697-d41a99c43e78>
+  PrefabRemaps:
+    []
+  Name: right_ear_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 7.044999, y: 3.248330, z: 0.382236}
+    Rotation: {x: -178.868973, y: 5.641136, z: -157.907486}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 150a501e-1c55-4c41-4d89-9a9e1f470a74
+  Components:
+    []
+- !<SceneObject/40cde9a7-648b-4305-777b-39028b2bd199>
+  PrefabRemaps:
+    []
+  Name: neck_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.890468, y: -0.000000, z: -0.125990}
+    Rotation: {x: 0.000000, y: -4.316507, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 337b977b-549b-4f61-401d-38d730c2ecf0
+  Components:
+    []
+- !<SceneObject/4229fe9a-1387-485e-530e-96cc4df6db10>
+  PrefabRemaps:
+    []
+  Name: left_ear_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 7.045041, y: -3.248331, z: 0.382236}
+    Rotation: {x: 1.807586, y: -4.348310, z: -22.087631}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> eaaf99c0-37ce-4414-6a54-318e3517dbe2
+  Components:
+    []
+- !<SceneObject/4263017e-0557-405e-6423-ca77645401ac>
+  PrefabRemaps:
+    []
+  Name: Dreamy_FOX_GEO_ALL_GRP
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ff048c2b-22c2-4323-6cf7-e9e941835e54
+    - !<own> c38c3747-1ba3-4199-5c89-1574e17df02e
+    - !<own> f3c5313a-49da-466d-4ec6-52cf540f2473
+    - !<own> 62b8e6de-4368-4714-4032-f6e549773c6a
+    - !<own> 5f4d98ca-22c9-4345-77c7-8949a37a204a
+  Components:
+    []
+- !<SceneObject/42d3e2e9-d74c-4725-75ba-955cb0d684b9>
+  PrefabRemaps:
+    []
+  Name: tail_08_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.804531, y: -0.000000, z: 0.000000}
+    Rotation: {x: 2.741186, y: 0.011429, z: -16.317400}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a92a6d4a-3b8e-4de0-5e51-6754fb5ee0fb
+  Components:
+    []
+- !<SceneObject/47576419-46ab-4fa8-5b65-0055361739c9>
+  PrefabRemaps:
+    []
+  Name: right_ear_04_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -1.445238, y: -0.055345, z: -0.015518}
+    Rotation: {x: 0.000000, y: 0.000000, z: -82.793938}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/4be19522-fff9-499b-6943-ecb9a84d90de>
+  PrefabRemaps:
+    []
+  Name: right_foot_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.835926, y: 0.000000, z: 0.000000}
+    Rotation: {x: 37.762772, y: -75.593903, z: -33.504829}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 50aa4e2e-1d93-4111-4b78-a6b9e711ab73
+  Components:
+    []
+- !<AssetImportMetadata/4d50bfa6-f16b-5a50-74f6-7dc0676e2e2c>
+  ImportedAssetIds:
+    ShaderGraph: !<reference> 4b77a555-98ed-474c-9e72-f3632d023880
+  ImporterName: ShaderGraphPassImporter
+  PrimaryAsset: !<reference> 4b77a555-98ed-474c-9e72-f3632d023880
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/4f48ac68-0762-4091-731a-cc8e2b835c7f>
+  PrefabRemaps:
+    []
+  Name: tail_09_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.812833, y: -0.000000, z: -0.000000}
+    Rotation: {x: 2.650038, y: 0.632000, z: -16.704243}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3075efac-69b1-4e2a-62f1-a7d26557d911
+  Components:
+    []
+- !<SceneObject/4fedd0d2-9bd5-4ab8-509d-26f4fa9e4a53>
+  PrefabRemaps:
+    []
+  Name: right_shoulder_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -1.937352, y: 0.000000, z: 0.000000}
+    Rotation: {x: -7.852444, y: -14.810437, z: -44.022289}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> fbf4e256-0b4c-4ce3-44b9-38651ddb9f17
+  Components:
+    []
+- !<SceneObject/4fefb633-c464-4d55-4944-84d1a2bd60f5>
+  PrefabRemaps:
+    []
+  Name: left_hand_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.719233, y: 0.000000, z: -0.000000}
+    Rotation: {x: -0.301013, y: 5.829701, z: -6.633520}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/50aa4e2e-1d93-4111-4b78-a6b9e711ab73>
+  PrefabRemaps:
+    []
+  Name: right_toe_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.144132, y: 0.000000, z: 0.000000}
+    Rotation: {x: -11.779127, y: -34.694763, z: 20.120750}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/50f43df0-7ee4-4666-5ac5-a9f135a6b40f>
+  PrefabRemaps:
+    []
+  Name: right_jacket_03_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.863302, y: 5.280466, z: -0.078695}
+    Rotation: {x: 172.493256, y: -0.000000, z: -89.972092}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/555ad466-cc77-41bb-630c-e00f911a6013>
+  PrefabRemaps:
+    []
+  Name: left_jacket_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.357407, y: -3.981340, z: 2.822795}
+    Rotation: {x: -7.506743, y: -0.000000, z: -89.972092}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/5566d9e4-e164-43d4-6a2d-4bf09348dac8>
+  PrefabRemaps:
+    []
+  Name: right_elbow_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.970105, y: 0.000000, z: 0.000000}
+    Rotation: {x: 27.020264, y: -36.275532, z: -20.505356}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 7c74f16c-583a-46c7-5cfd-6a8e8bab2b31
+  Components:
+    []
+- !<SceneObject/5a356b74-3735-49d1-6c5f-1e5f83319b28>
+  PrefabRemaps:
+    []
+  Name: right_toe_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.144132, y: 0.000000, z: 0.000000}
+    Rotation: {x: -11.779127, y: -34.694767, z: 20.120749}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/5d3f06ec-a70f-4ee7-70ed-0a17f0a22882>
+  PrefabRemaps:
+    []
+  Name: right_leg_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.946911, y: 0.000000, z: 0.000000}
+    Rotation: {x: 18.862057, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9d731e7e-5f41-49e7-5102-f511d208e2a7
+  Components:
+    []
+- !<SceneObject/5f4d98ca-22c9-4345-77c7-8949a37a204a>
+  PrefabRemaps:
+    []
+  Name: head_GEO
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.259141, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> ea08d1d9-9836-4c48-5985-2557bdc616fa
+- !<SceneObject/61d29083-2811-40e5-6fe9-66733c7462ba>
+  PrefabRemaps:
+    []
+  Name: left_ear_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 7.045041, y: -3.248331, z: 0.382236}
+    Rotation: {x: 1.807586, y: -4.348310, z: -22.087631}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 6d9ca354-2173-49d3-6c95-018d05fe4709
+  Components:
+    []
+- !<AnimationPlayer/62279bfa-c6f2-4c75-426f-7dd027e85e50>
+  PrefabRemaps:
+    []
+  Name: component_11
+  Enabled: true
+  Autoplay: true
+  ClipRangeType: Frames
+  AnimationClips:
+    - !<AnimationClip>
+      AnimationAsset: !<reference> 1334bbab-2b12-43c9-bbd5-da0241c83fb7
+      Name: IDLE
+      Weight: 1.000000
+      PlaybackSpeed: 1.000000
+      Begin: 0.000000
+      End: 320.000000
+      Offset: 0.000000
+      Reversed: false
+      Disabled: false
+      BlendMode: Default
+      ScaleMode: Multiply
+      PlaybackMode: Loop
+    - !<AnimationClip>
+      AnimationAsset: !<reference> 1334bbab-2b12-43c9-bbd5-da0241c83fb7
+      Name: FLY
+      Weight: 0.000000
+      PlaybackSpeed: 1.000000
+      Begin: 328.000000
+      End: 344.000000
+      Offset: 0.000000
+      Reversed: false
+      Disabled: true
+      BlendMode: Default
+      ScaleMode: Multiply
+      PlaybackMode: Loop
+- !<SceneObject/62b8e6de-4368-4714-4032-f6e549773c6a>
+  PrefabRemaps:
+    []
+  Name: nose_GEO
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 14.686017, z: 5.239355}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 01c5d265-a159-4099-470b-5f415216a680
+- !<SceneObject/652695a9-f423-409e-779b-9bca4ccdcfc6>
+  PrefabRemaps:
+    []
+  Name: right_leg_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.946911, y: 0.000000, z: 0.000000}
+    Rotation: {x: 18.862057, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> fdc44c3c-2d13-41c7-4f0d-3926e927cced
+  Components:
+    []
+- !<SceneObject/677074ac-03a6-4a53-70c2-e7b2f374673a>
+  PrefabRemaps:
+    []
+  Name: hips_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.500613, y: -0.000233, z: 0.012242}
+    Rotation: {x: -1.400817, y: -0.000000, z: -89.973328}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 073fd20c-bd1c-4421-67d9-bf4ab1ca4602
+    - !<own> 9d0d4fac-643d-4200-7d1c-60dd033377f7
+    - !<own> 14688cb9-6569-4c47-4c13-29592b709b06
+  Components:
+    []
+- !<SceneObject/693a1c1c-631b-4a89-42e7-7a82a985c8f6>
+  PrefabRemaps:
+    []
+  Name: tail_03_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.763578, y: -0.000000, z: -0.000000}
+    Rotation: {x: 5.334574, y: 8.335038, z: 34.493988}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> fafcdb4e-104d-4766-6216-428aa08cfbb5
+  Components:
+    []
+- !<AssetImportMetadata/6a4239ef-41eb-c4dc-bdf1-90b7fb61a332>
+  ImportedAssetIds:
+    Texture: !<reference> 8021858d-d780-4f6b-b1cb-8d05e3bcab0c
+  ImporterName: FileTextureImporter
+  PrimaryAsset: !<reference> 8021858d-d780-4f6b-b1cb-8d05e3bcab0c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/6c5e7055-8ba9-2557-b2c2-29ed6d0c8901>
+  ImportedAssetIds:
+    ShaderGraph: !<reference> 1655c17e-afde-4ced-8eb0-cb33c9c5cd12
+  ImporterName: ShaderGraphPassImporter
+  PrimaryAsset: !<reference> 1655c17e-afde-4ced-8eb0-cb33c9c5cd12
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/6d21692f-a421-41ef-7c0b-55c549f70190>
+  PrefabRemaps:
+    []
+  Name: head_GEO
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.259141, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 8a552c2c-6dc5-48de-5cd6-efa8298cb1e9
+- !<SceneObject/6d9ca354-2173-49d3-6c95-018d05fe4709>
+  PrefabRemaps:
+    []
+  Name: left_ear_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 2.513342, y: -0.000000, z: 0.000000}
+    Rotation: {x: 0.685467, y: -3.598912, z: 10.985112}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 8a9fd9b8-3153-444f-5363-4af3e83b0e88
+  Components:
+    []
+- !<SceneObject/6f7d7236-56ba-4f40-60ca-6e76b8f06dca>
+  PrefabRemaps:
+    []
+  Name: left_shoulder_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.937352, y: 0.000000, z: 0.000000}
+    Rotation: {x: 10.272378, y: 2.941384, z: -48.708961}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> be56ba0c-1ab5-49db-4812-a1432085662d
+  Components:
+    []
+- !<SceneObject/70db086e-6276-469a-7c95-8c69c6754ed2>
+  PrefabRemaps:
+    []
+  Name: spine_03_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.624416, y: 0.000000, z: -0.000000}
+    Rotation: {x: 0.402012, y: 7.588983, z: -0.118705}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ea3dd462-d9b2-4c4d-66d5-a193b6f83cc5
+  Components:
+    []
+- !<SceneObject/72ca6f90-4269-49b4-6537-3fa18c0f450c>
+  PrefabRemaps:
+    []
+  Name: right_jacket_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.405293, y: 3.369873, z: 2.890476}
+    Rotation: {x: 172.493256, y: 0.000000, z: -89.972092}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<AssetImportMetadata/74b1c2be-51ac-f953-f4bc-593e7f8078c2>
+  ImportedAssetIds:
+    Texture: !<reference> adfbb83c-c913-4c45-b6d7-a45ddb5eceb5
+  ImporterName: FileTextureImporter
+  PrimaryAsset: !<reference> adfbb83c-c913-4c45-b6d7-a45ddb5eceb5
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/74d8946e-cd61-495c-556b-99d91265c3e9>
+  PrefabRemaps:
+    []
+  Name: left_jacket_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.621499, y: -3.657155, z: -3.243694}
+    Rotation: {x: -7.506742, y: -0.000000, z: -89.972092}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/7660e553-2894-43a2-50e1-b30a5b078b55>
+  PrefabRemaps:
+    []
+  Name: left_ear_04_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.445166, y: 0.055332, z: 0.015523}
+    Rotation: {x: 0.000000, y: 0.000000, z: -82.793938}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<AssetImportMetadata/7829b709-9177-4da2-e308-9bc593a7c6d7>
+  ImportedAssetIds:
+    Texture: !<reference> 5db7f6dc-f53d-4473-9a9c-0648c8314ffc
+  ImporterName: FileTextureImporter
+  PrimaryAsset: !<reference> 5db7f6dc-f53d-4473-9a9c-0648c8314ffc
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/785b87d9-e013-2707-17a9-21eeeef1c5a2>
+  ImportedAssetIds:
+    Texture: !<reference> a67aa961-f6d0-4b0c-aa15-b05757765bff
+  ImporterName: FileTextureImporter
+  PrimaryAsset: !<reference> a67aa961-f6d0-4b0c-aa15-b05757765bff
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/79051b95-b2a0-4862-5ea0-01976f1ae193>
+  PrefabRemaps:
+    []
+  Name: hips_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.500613, y: -0.000233, z: 0.012242}
+    Rotation: {x: -1.400817, y: -0.000000, z: -89.973328}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 92e93c83-3a2f-481e-6a0f-8d2006ed2cd1
+    - !<own> 8b4c61bf-22e8-4075-6e66-8546d9afe885
+    - !<own> b353bde8-5036-4b0e-50c9-2434a85cd2d7
+  Components:
+    []
+- !<SceneObject/7c74f16c-583a-46c7-5cfd-6a8e8bab2b31>
+  PrefabRemaps:
+    []
+  Name: right_forearm_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.719233, y: 0.000000, z: -0.000000}
+    Rotation: {x: 5.788628, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0bb57788-bb61-40b1-523d-3d342adbb668
+  Components:
+    []
+- !<SceneObject/7cb6d835-7c24-4003-4316-2ad7b9860758>
+  PrefabRemaps:
+    []
+  Name: right_ear_03_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -1.796086, y: -0.063118, z: 0.061585}
+    Rotation: {x: -1.255661, y: -14.197137, z: 4.356471}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 47576419-46ab-4fa8-5b65-0055361739c9
+  Components:
+    []
+- !<SceneObject/8132c510-2245-4d78-5378-32f23bdaa9c1>
+  PrefabRemaps:
+    []
+  Name: right_hand_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.719233, y: 0.000000, z: -0.000000}
+    Rotation: {x: 8.067016, y: -20.041328, z: -12.841851}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/8142863d-7c6e-4ef6-5bd6-32809703b1b8>
+  PrefabRemaps:
+    []
+  Name: tail_03_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.763578, y: -0.000000, z: -0.000000}
+    Rotation: {x: 5.334575, y: 8.335038, z: 34.493988}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ce5cf2c5-0694-4d37-6e40-cc4a34f7d97c
+  Components:
+    []
+- !<SceneObject/81f985e9-a7a5-414a-7ec3-da52964aecbb>
+  PrefabRemaps:
+    []
+  Name: right_elbow_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.970105, y: 0.000000, z: 0.000000}
+    Rotation: {x: 27.020264, y: -36.275536, z: -20.505356}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 02584903-12a7-4f77-4281-f0f873f2e1d1
+  Components:
+    []
+- !<SceneObject/82b2d8a6-512d-47e1-72a0-10e732384301>
+  PrefabRemaps:
+    []
+  Name: neck_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.890468, y: -0.000000, z: -0.125990}
+    Rotation: {x: 0.000000, y: -4.316508, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9bd701bd-9cb4-4065-5e62-e67d135086ab
+  Components:
+    []
+- !<SceneObject/854da13e-99a4-4c89-43a7-c34fd4f227b3>
+  PrefabRemaps:
+    []
+  Name: right_shoulder_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -1.937352, y: 0.000000, z: 0.000000}
+    Rotation: {x: -7.852444, y: -14.810437, z: -44.022289}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0aec0c3f-0bf4-46af-56b7-72750c3bed95
+  Components:
+    []
+- !<SceneObject/86519e99-ab8b-4beb-6dba-00b464e97d03>
+  PrefabRemaps:
+    []
+  Name: left_elbow_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.970105, y: 0.000000, z: 0.000000}
+    Rotation: {x: -12.284747, y: -19.778522, z: 2.218077}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> bcf7d427-4aea-4d2d-6b33-40984f131879
+  Components:
+    []
+- !<SceneObject/88837090-392a-4108-76e4-aa59e3bb18dc>
+  PrefabRemaps:
+    []
+  Name: nose_GEO
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 14.686017, z: 5.239355}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> c6e7f664-0e04-405e-6fff-45b40bc9fa67
+- !<SceneObject/88a56740-0060-4619-5a2a-6c6f36e300c3>
+  PrefabRemaps:
+    []
+  Name: left_toe_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.144132, y: 0.000000, z: 0.000000}
+    Rotation: {x: 9.321831, y: -35.347687, z: -15.840135}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/89e3d27c-64f6-4bf1-48f8-126081c641d6>
+  PrefabRemaps:
+    []
+  Name: Body_GEO
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 35c02723-6103-4f06-7789-00f1c4f147f7
+- !<RenderMeshVisual/8a552c2c-6dc5-48de-5cd6-efa8298cb1e9>
+  PrefabRemaps:
+    []
+  Name: component_8
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 020f85cd-8c61-4f40-b9cd-7ab98bfdeaf8
+  Mesh: !<reference> 1ab61ee1-1d44-4f40-a054-91ccf85be909
+  Skin: !<reference> cb82716c-cb4c-4e63-4ec0-cd20db666213
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/8a9fd9b8-3153-444f-5363-4af3e83b0e88>
+  PrefabRemaps:
+    []
+  Name: left_ear_03_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.796076, y: 0.063117, z: -0.061590}
+    Rotation: {x: 0.755131, y: -7.383152, z: 2.451544}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d258dc07-1905-4f5f-6699-fc8dd39c6e61
+  Components:
+    []
+- !<SceneObject/8b4c61bf-22e8-4075-6e66-8546d9afe885>
+  PrefabRemaps:
+    []
+  Name: right_leg_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -2.766141, y: 0.179201, z: -0.200078}
+    Rotation: {x: 19.670002, y: -11.798772, z: -93.250610}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 5d3f06ec-a70f-4ee7-70ed-0a17f0a22882
+  Components:
+    []
+- !<SceneObject/90b81442-88bd-4184-5925-545952b6e80d>
+  PrefabRemaps:
+    []
+  Name: tail_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.813994, y: -0.000000, z: 0.000000}
+    Rotation: {x: 3.893368, y: 5.812644, z: 22.374586}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 8142863d-7c6e-4ef6-5bd6-32809703b1b8
+  Components:
+    []
+- !<SceneObject/92e93c83-3a2f-481e-6a0f-8d2006ed2cd1>
+  PrefabRemaps:
+    []
+  Name: left_leg_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 2.766141, y: 0.179201, z: -0.200078}
+    Rotation: {x: -13.394538, y: -18.437494, z: -78.156761}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f09fddae-1bac-4f91-6c81-b7b333748353
+  Components:
+    []
+- !<SceneObject/9503962f-a0ea-4c70-43fe-483dc1611df0>
+  PrefabRemaps:
+    []
+  Name: nose_03_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.681116, y: 0.000000, z: 0.000000}
+    Rotation: {x: 20.556049, y: 90.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/954a25eb-5a3c-4de0-40fa-5e2812cd3ba0>
+  PrefabRemaps:
+    []
+  Name: left_jacket_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.357407, y: -3.981340, z: 2.822795}
+    Rotation: {x: -7.506742, y: -0.000000, z: -89.972092}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<RenderMeshVisual/98fde2d2-d924-4e61-7006-47b069e72382>
+  PrefabRemaps:
+    []
+  Name: component_4
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> a5fd9fa7-e071-4a93-9fbc-4b98b84f284d
+  Mesh: !<reference> 221d33a7-cd0b-49c6-837d-654c1f96bfaf
+  Skin: !<reference> 123ab213-ece0-4990-5c5d-c7f6aab5a571
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/99329cc5-3346-4be3-a271-c1599ba786d0>
+  Prototype: !<ObjectOwner/f32156a8-37fc-4659-bcdc-764dc19202d1>
+    PackagePath: ""
+    objects:
+      - !<own> a4441023-6894-4b50-54db-970c2f3297b8
+- !<AssetImportMetadata/9aef0c3b-2357-aacf-76d4-17bf96137d03>
+  ImportedAssetIds:
+    Texture: !<reference> d82eb422-48ba-4ebb-9c88-6b26a3c31e64
+  ImporterName: FileTextureImporter
+  PrimaryAsset: !<reference> d82eb422-48ba-4ebb-9c88-6b26a3c31e64
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/9bd701bd-9cb4-4065-5e62-e67d135086ab>
+  PrefabRemaps:
+    []
+  Name: head_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.073783, y: -0.000000, z: -0.000000}
+    Rotation: {x: 15.431093, y: -2.959146, z: -0.046664}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 4229fe9a-1387-485e-530e-96cc4df6db10
+    - !<own> bdb95dba-b75f-44ff-5c12-3eb6bdf7f7aa
+    - !<own> f8867f2a-09d0-428e-7f34-8765a52d855d
+    - !<own> fde2bb62-eb21-4ce0-4a2b-775783b99980
+    - !<own> 9c584870-7b14-4fbf-74b4-1415b7388b2e
+    - !<own> 3ebc1f7e-fc22-414b-5697-d41a99c43e78
+  Components:
+    []
+- !<SceneObject/9c584870-7b14-4fbf-74b4-1415b7388b2e>
+  PrefabRemaps:
+    []
+  Name: nose_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.455047, y: -0.000000, z: 4.251815}
+    Rotation: {x: -84.034721, y: -78.641411, z: -5.995573}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d3f8b61a-b4cb-4554-7de8-5f697483620e
+  Components:
+    []
+- !<SceneObject/9d0d4fac-643d-4200-7d1c-60dd033377f7>
+  PrefabRemaps:
+    []
+  Name: right_leg_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -2.766141, y: 0.179201, z: -0.200078}
+    Rotation: {x: 19.670004, y: -11.798772, z: -93.250610}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 652695a9-f423-409e-779b-9bca4ccdcfc6
+  Components:
+    []
+- !<SceneObject/9d731e7e-5f41-49e7-5102-f511d208e2a7>
+  PrefabRemaps:
+    []
+  Name: right_knee_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.946911, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 28.797979, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> b8caa0d4-919f-4bd2-6a60-3b6398226921
+  Components:
+    []
+- !<SceneObject/9dacb6d7-c340-443d-6731-6ec5b667b717>
+  PrefabRemaps:
+    []
+  Name: tail_08_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.804531, y: -0.000000, z: 0.000000}
+    Rotation: {x: 2.741186, y: 0.011429, z: -16.317400}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 4f48ac68-0762-4091-731a-cc8e2b835c7f
+  Components:
+    []
+- !<SceneObject/9e348f4f-a67c-42a2-53aa-319aab66e698>
+  PrefabRemaps:
+    []
+  Name: tail_11_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.814297, y: -0.000000, z: -0.000000}
+    Rotation: {x: 2.742825, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/a120ae9e-f1d7-4a7a-56b9-67749cfa099e>
+  PrefabRemaps:
+    []
+  Name: right_jacket_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.405293, y: 3.369873, z: 2.890476}
+    Rotation: {x: 172.493256, y: -0.000000, z: -89.972092}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/a1ccbd30-bff3-4175-7758-99aea1120af3>
+  PrefabRemaps:
+    []
+  Name: spine_04_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.393294, y: -0.000000, z: -0.000000}
+    Rotation: {x: 0.411298, y: -1.443425, z: -0.029892}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 82b2d8a6-512d-47e1-72a0-10e732384301
+    - !<own> ba68a20a-3874-4c90-587a-1bdcf1ac2447
+    - !<own> 38525170-488f-40d9-7909-575f08198134
+  Components:
+    []
+- !<SceneObject/a28aafa6-5853-4a14-6465-f06a9a3ee1a3>
+  PrefabRemaps:
+    []
+  Name: Dreamy_FOX_GEO_ALL_GRP
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a70e8be9-b59a-4141-65b1-5c4cf9584691
+    - !<own> 89e3d27c-64f6-4bf1-48f8-126081c641d6
+    - !<own> bccf34ac-1c39-4e0c-614f-f5e1ca8aae65
+    - !<own> 88837090-392a-4108-76e4-aa59e3bb18dc
+    - !<own> 6d21692f-a421-41ef-7c0b-55c549f70190
+  Components:
+    []
+- !<SceneObject/a3f248cf-1e25-45d6-6034-a8b26a81dcdc>
+  PrefabRemaps:
+    []
+  Name: spine_03_JNT_2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.393337, y: -0.000000, z: -0.000000}
+    Rotation: {x: 0.405942, y: 2.413218, z: 0.022171}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a6f04f52-eaac-420b-60ac-d5c4d190e1ad
+  Components:
+    []
+- !<SceneObject/a4441023-6894-4b50-54db-970c2f3297b8>
+  PrefabRemaps:
+    []
+  Name: Fox__ADD_TO_SCENE
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 0.500000, y: 0.500000, z: 0.500000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e2a9fc60-8069-4139-4e96-60b32ffb3ad3
+    - !<own> a28aafa6-5853-4a14-6465-f06a9a3ee1a3
+  Components:
+    - !<own> cb82716c-cb4c-4e63-4ec0-cd20db666213
+    - !<own> 62279bfa-c6f2-4c75-426f-7dd027e85e50
+- !<SceneObject/a4d67037-2ee0-4696-642c-e30f89380041>
+  PrefabRemaps:
+    []
+  Name: back_jacket_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.230134, y: 0.000112, z: -4.120349}
+    Rotation: {x: -7.506743, y: -0.000000, z: -89.972092}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/a5fd002d-9fea-44ea-67ce-2d37c0d24e51>
+  PrefabRemaps:
+    []
+  Name: spine_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.291767, y: 4.897032, z: -0.517349}
+    Rotation: {x: 14.696981, y: -9.498716, z: 88.622757}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> b366aada-f25a-4026-761c-f3984a700427
+    - !<own> 79051b95-b2a0-4862-5ea0-01976f1ae193
+    - !<own> 555ad466-cc77-41bb-630c-e00f911a6013
+    - !<own> fac3e714-9b45-49c3-5799-4ff8c571ea5d
+    - !<own> ff69920e-622c-4cea-4361-e7c878522056
+    - !<own> a4d67037-2ee0-4696-642c-e30f89380041
+    - !<own> 2e0a695d-4a54-40c5-4235-5958ad04831a
+    - !<own> 72ca6f90-4269-49b4-6537-3fa18c0f450c
+    - !<own> 15b4ba00-1ce7-4cbd-59a4-fc17917bc3a9
+    - !<own> dcd4496c-a9e0-4934-7f00-55140566826e
+  Components:
+    []
+- !<SceneObject/a6c09a93-6d6f-4560-4118-c33ab5b13ed4>
+  PrefabRemaps:
+    []
+  Name: tail_07_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.806688, y: 0.000000, z: -0.000000}
+    Rotation: {x: 2.809615, y: -0.325933, z: -23.161226}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9dacb6d7-c340-443d-6731-6ec5b667b717
+  Components:
+    []
+- !<SceneObject/a6f04f52-eaac-420b-60ac-d5c4d190e1ad>
+  PrefabRemaps:
+    []
+  Name: spine_04_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.393294, y: -0.000000, z: -0.000000}
+    Rotation: {x: 0.411298, y: -1.443425, z: -0.029892}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 40cde9a7-648b-4305-777b-39028b2bd199
+    - !<own> fbbcc9ac-e151-4ca2-711c-26080d069a4f
+    - !<own> c3f36f99-170d-40df-5d23-b987c3b5ec7b
+  Components:
+    []
+- !<SceneObject/a70e8be9-b59a-4141-65b1-5c4cf9584691>
+  PrefabRemaps:
+    []
+  Name: Hat1_GEO
+  Enabled: false
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 06e1b2bb-5ae6-4706-6af0-9f08b2761f9f
+- !<SceneObject/a88c2003-3bbd-4b59-5064-40d4be65e2d9>
+  PrefabRemaps:
+    []
+  Name: left_jacket_03_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.855859, y: -5.568525, z: -0.466249}
+    Rotation: {x: -7.506742, y: -0.000000, z: -89.972092}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/a9263658-526e-4aa3-43c5-e4652459e6d5>
+  PrefabRemaps:
+    []
+  Name: spine_03_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.624416, y: 0.000000, z: -0.000000}
+    Rotation: {x: 0.402012, y: 7.588983, z: -0.118705}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a3f248cf-1e25-45d6-6034-a8b26a81dcdc
+  Components:
+    []
+- !<SceneObject/a92a6d4a-3b8e-4de0-5e51-6754fb5ee0fb>
+  PrefabRemaps:
+    []
+  Name: tail_09_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.812833, y: -0.000000, z: -0.000000}
+    Rotation: {x: 2.650038, y: 0.632000, z: -16.704243}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1bbe4a72-1f95-4a1d-594a-7dad305ec726
+  Components:
+    []
+- !<AnimationPlayer/a989705c-078e-42f5-710d-5f21611ea2a7>
+  PrefabRemaps:
+    []
+  Name: component_11
+  Enabled: true
+  Autoplay: true
+  ClipRangeType: Frames
+  AnimationClips:
+    - !<AnimationClip>
+      AnimationAsset: !<reference> 1334bbab-2b12-43c9-bbd5-da0241c83fb7
+      Name: BaseLayer
+      Weight: 1.000000
+      PlaybackSpeed: 1.000000
+      Begin: 0.000000
+      End: 11.933333
+      Offset: 0.000000
+      Reversed: false
+      Disabled: false
+      BlendMode: Default
+      ScaleMode: Multiply
+      PlaybackMode: Loop
+- !<SceneObject/ac07fd1c-1562-4d77-581f-481a55db0d80>
+  PrefabRemaps:
+    []
+  Name: right_foot_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.835926, y: 0.000000, z: 0.000000}
+    Rotation: {x: 37.762772, y: -75.593903, z: -33.504826}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 5a356b74-3735-49d1-6c5f-1e5f83319b28
+  Components:
+    []
+- !<SceneObject/ad56b269-59e3-4296-6634-07e040878036>
+  PrefabRemaps:
+    []
+  Name: left_shoulder_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.937352, y: 0.000000, z: 0.000000}
+    Rotation: {x: 10.272378, y: 2.941384, z: -48.708961}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3a68c8aa-3d87-41cc-532f-be1c97d2f392
+  Components:
+    []
+- !<AssetImportMetadata/ad953786-3d3a-d6fe-296a-344e7a493993>
+  ImportedAssetIds:
+    ObjectPrefab: !<reference> d2b34f09-3319-4707-8c79-0c623cf1e575
+  ImporterName: ObjectPrefabImporter
+  PrimaryAsset: !<reference> d2b34f09-3319-4707-8c79-0c623cf1e575
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    ObjectPrefab: !<own> 99329cc5-3346-4be3-a271-c1599ba786d0
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/ae4f1bc8-b45a-49ff-532e-a5ec9af47869>
+  PrefabRemaps:
+    []
+  Name: left_ear_03_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.796076, y: 0.063117, z: -0.061590}
+    Rotation: {x: 0.755131, y: -7.383152, z: 2.451544}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 7660e553-2894-43a2-50e1-b30a5b078b55
+  Components:
+    []
+- !<RenderMeshVisual/b04d55f4-5621-40c9-6288-3b5bfef82d5b>
+  PrefabRemaps:
+    []
+  Name: component_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 2b944c5c-8ec3-475e-9194-c62854c98a99
+  Mesh: !<reference> 485d70ef-0c02-4050-a6d2-daf50b8b078b
+  Skin: !<reference> 123ab213-ece0-4990-5c5d-c7f6aab5a571
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/b2981a2e-df0f-4e79-47b6-7d3c6f748ae3>
+  PrefabRemaps:
+    []
+  Name: left_elbow_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.970105, y: 0.000000, z: 0.000000}
+    Rotation: {x: -12.284747, y: -19.778522, z: 2.218077}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 148b516d-0337-4a27-485f-9cd47a9e4cae
+  Components:
+    []
+- !<SceneObject/b353bde8-5036-4b0e-50c9-2434a85cd2d7>
+  PrefabRemaps:
+    []
+  Name: tail_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: -0.676985, z: -3.730481}
+    Rotation: {x: 110.146790, y: 84.298233, z: 110.492325}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 90b81442-88bd-4184-5925-545952b6e80d
+  Components:
+    []
+- !<SceneObject/b366aada-f25a-4026-761c-f3984a700427>
+  PrefabRemaps:
+    []
+  Name: spine_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.624366, y: -0.000000, z: 0.000000}
+    Rotation: {x: 0.409282, y: 2.801591, z: 0.053400}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a9263658-526e-4aa3-43c5-e4652459e6d5
+  Components:
+    []
+- !<SceneObject/b8caa0d4-919f-4bd2-6a60-3b6398226921>
+  PrefabRemaps:
+    []
+  Name: right_knee_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.835926, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ac07fd1c-1562-4d77-581f-481a55db0d80
+  Components:
+    []
+- !<SceneObject/b9732b69-3607-422f-561a-0a40c506f969>
+  PrefabRemaps:
+    []
+  Name: left_hand_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.719233, y: 0.000000, z: -0.000000}
+    Rotation: {x: -0.301013, y: 5.829701, z: -6.633520}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/ba68a20a-3874-4c90-587a-1bdcf1ac2447>
+  PrefabRemaps:
+    []
+  Name: left_clavicle_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.715343, y: -2.392349, z: -0.060550}
+    Rotation: {x: -0.181750, y: 26.482433, z: -101.628159}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 6f7d7236-56ba-4f40-60ca-6e76b8f06dca
+  Components:
+    []
+- !<SceneObject/baba35be-5749-4dc1-4eec-62e1da3b4e6c>
+  PrefabRemaps:
+    []
+  Name: tail_06_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.813890, y: 0.000000, z: -0.000000}
+    Rotation: {x: 2.462635, y: 2.312952, z: -13.812428}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a6c09a93-6d6f-4560-4118-c33ab5b13ed4
+  Components:
+    []
+- !<SceneObject/bccf34ac-1c39-4e0c-614f-f5e1ca8aae65>
+  PrefabRemaps:
+    []
+  Name: Jacket_GEO
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> e98474ef-c7a7-4223-4ba0-41662015c3b6
+- !<SceneObject/bcf7d427-4aea-4d2d-6b33-40984f131879>
+  PrefabRemaps:
+    []
+  Name: left_forearm_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.719233, y: 0.000000, z: -0.000000}
+    Rotation: {x: 0.037128, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 4fefb633-c464-4d55-4944-84d1a2bd60f5
+  Components:
+    []
+- !<SceneObject/bdb95dba-b75f-44ff-5c12-3eb6bdf7f7aa>
+  PrefabRemaps:
+    []
+  Name: left_hoodie_top_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 2.283807, y: -5.352471, z: 0.098233}
+    Rotation: {x: 1.066505, y: 1.041628, z: -89.956253}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/be56ba0c-1ab5-49db-4812-a1432085662d>
+  PrefabRemaps:
+    []
+  Name: left_up_arm_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.970105, y: 0.000000, z: 0.000000}
+    Rotation: {x: -0.606054, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> b2981a2e-df0f-4e79-47b6-7d3c6f748ae3
+  Components:
+    []
+- !<AssetImportMetadata/c15a92c1-01c6-775c-7876-38245f677968>
+  ImportedAssetIds:
+    Texture: !<reference> d374d665-3e21-4e87-bd0c-802ea6efd239
+  ImporterName: FileTextureImporter
+  PrimaryAsset: !<reference> d374d665-3e21-4e87-bd0c-802ea6efd239
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/c38c3747-1ba3-4199-5c89-1574e17df02e>
+  PrefabRemaps:
+    []
+  Name: Body_GEO
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> d5351988-9a33-4629-50ba-15811b0bcdc9
+- !<SceneObject/c3f36f99-170d-40df-5d23-b987c3b5ec7b>
+  PrefabRemaps:
+    []
+  Name: right_clavicle_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.715343, y: 2.392349, z: -0.060550}
+    Rotation: {x: -166.371277, y: -14.551225, z: -76.687813}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 854da13e-99a4-4c89-43a7-c34fd4f227b3
+  Components:
+    []
+- !<AssetImportMetadata/c4cc5b14-b6fb-bc8b-9d07-41e28ba7ca2c>
+  ImportedAssetIds:
+    Texture: !<reference> a7834447-822d-4c87-ba23-ad2779b16af0
+  ImporterName: FileTextureImporter
+  PrimaryAsset: !<reference> a7834447-822d-4c87-ba23-ad2779b16af0
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/c50e8bd8-ea49-4984-7160-9edd05313d03>
+  PrefabRemaps:
+    []
+  Name: right_ear_03_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -1.796086, y: -0.063118, z: 0.061585}
+    Rotation: {x: -1.255661, y: -14.197138, z: 4.356471}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 2319d351-0dc2-4052-78e8-4e4a37252441
+  Components:
+    []
+- !<SceneObject/c5b54557-e8dc-46bd-4313-38d2da8534a4>
+  PrefabRemaps:
+    []
+  Name: spine_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.624366, y: -0.000000, z: 0.000000}
+    Rotation: {x: 0.409282, y: 2.801591, z: 0.053400}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 70db086e-6276-469a-7c95-8c69c6754ed2
+  Components:
+    []
+- !<RenderMeshVisual/c6e7f664-0e04-405e-6fff-45b40bc9fa67>
+  PrefabRemaps:
+    []
+  Name: component_6
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> b71931b5-bdb2-4a68-9305-2de5e0596308
+  Mesh: !<reference> 63e0f2fe-af3e-4e9f-856c-514908821735
+  Skin: !<reference> cb82716c-cb4c-4e63-4ec0-cd20db666213
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<AssetImportMetadata/ca138ed7-1157-8b21-90c0-c560f3117ce9>
+  ImportedAssetIds:
+    Material: !<reference> 5a1fe799-664a-4710-876d-327beeab7d4a
+  ImporterName: MaterialImporter
+  PrimaryAsset: !<reference> 5a1fe799-664a-4710-876d-327beeab7d4a
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/cabc18b1-d458-48ed-60c1-64cced325612>
+  PrefabRemaps:
+    []
+  Name: tail_06_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.813890, y: 0.000000, z: -0.000000}
+    Rotation: {x: 2.462635, y: 2.312952, z: -13.812428}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 2a61d8b1-e2fd-47c9-5f69-89faf25dbff9
+  Components:
+    []
+- !<Skin/cb82716c-cb4c-4e63-4ec0-cd20db666213>
+  PrefabRemaps:
+    []
+  Name: component_10
+  Enabled: true
+  skinBones:
+    Jacket_GEO: !<reference> bccf34ac-1c39-4e0c-614f-f5e1ca8aae65
+    Body_GEO: !<reference> 89e3d27c-64f6-4bf1-48f8-126081c641d6
+    right_jacket_02_JNT: !<reference> d7814937-68f8-4252-486e-da20e92f9ef2
+    right_jacket_03_JNT: !<reference> 50f43df0-7ee4-4666-5ac5-a9f135a6b40f
+    right_jacket_01_JNT: !<reference> a120ae9e-f1d7-4a7a-56b9-67749cfa099e
+    left_jacket_02_JNT: !<reference> 74d8946e-cd61-495c-556b-99d91265c3e9
+    back_jacket_01_JNT: !<reference> 1036243b-395e-4739-67e2-e855f0cb8514
+    front_jacket_01_JNT: !<reference> 072a4678-3797-4d5e-4312-43f3ed8373b2
+    left_jacket_01_JNT: !<reference> 954a25eb-5a3c-4de0-40fa-5e2812cd3ba0
+    tail_11_JNT: !<reference> fbd6982e-0021-4787-549a-2e96283f0310
+    tail_10_JNT: !<reference> 1bbe4a72-1f95-4a1d-594a-7dad305ec726
+    tail_09_JNT: !<reference> a92a6d4a-3b8e-4de0-5e51-6754fb5ee0fb
+    tail_07_JNT: !<reference> 2a61d8b1-e2fd-47c9-5f69-89faf25dbff9
+    tail_05_JNT: !<reference> 26197531-2a52-4a5a-6116-a9fc9e4507dc
+    tail_04_JNT: !<reference> fafcdb4e-104d-4766-6216-428aa08cfbb5
+    tail_03_JNT: !<reference> 693a1c1c-631b-4a89-42e7-7a82a985c8f6
+    tail_01_JNT: !<reference> 14688cb9-6569-4c47-4c13-29592b709b06
+    right_toe_JNT: !<reference> 50aa4e2e-1d93-4111-4b78-a6b9e711ab73
+    left_leg_01_JNT: !<reference> 073fd20c-bd1c-4421-67d9-bf4ab1ca4602
+    right_hand_JNT: !<reference> 0bb57788-bb61-40b1-523d-3d342adbb668
+    nose_03_JNT: !<reference> ddbc63e3-ba08-4440-4a6c-10509aee8846
+    right_knee_01_JNT: !<reference> fdc44c3c-2d13-41c7-4f0d-3926e927cced
+    right_elbow_JNT: !<reference> 5566d9e4-e164-43d4-6a2d-4bf09348dac8
+    right_ear_03_JNT: !<reference> 7cb6d835-7c24-4003-4316-2ad7b9860758
+    left_hand_JNT: !<reference> b9732b69-3607-422f-561a-0a40c506f969
+    right_leg_02_JNT: !<reference> 652695a9-f423-409e-779b-9bca4ccdcfc6
+    spine_01_JNT: !<reference> d40b04e0-3cdf-45f8-4fd9-b5b3b2fcd2ee
+    right_ear_02_JNT: !<reference> 150a501e-1c55-4c41-4d89-9a9e1f470a74
+    right_leg_01_JNT: !<reference> 9d0d4fac-643d-4200-7d1c-60dd033377f7
+    left_knee_02_JNT: !<reference> 1e2831ad-85c7-4331-74cf-bcda398d87e2
+    left_foot_JNT: !<reference> 177e511d-9da2-4a71-7a7b-922ade12324e
+    left_toe_JNT: !<reference> 09e03f55-0b2b-42d9-635a-da46a4324cd9
+    right_forearm_JNT: !<reference> 7c74f16c-583a-46c7-5cfd-6a8e8bab2b31
+    right_ear_01_JNT: !<reference> 3ebc1f7e-fc22-414b-5697-d41a99c43e78
+    right_shoulder_JNT: !<reference> 4fedd0d2-9bd5-4ab8-509d-26f4fa9e4a53
+    left_leg_02_JNT: !<reference> d41a9383-7e76-4a63-6305-2b59bafc4049
+    hips_JNT: !<reference> 677074ac-03a6-4a53-70c2-e7b2f374673a
+    right_knee_02_JNT: !<reference> 2d724539-0f09-4c57-61c1-6da87b79f10c
+    left_ear_03_JNT: !<reference> ae4f1bc8-b45a-49ff-532e-a5ec9af47869
+    left_up_arm_JNT: !<reference> be56ba0c-1ab5-49db-4812-a1432085662d
+    Dreamy_Fox_ROOT_JNT: !<reference> e2a9fc60-8069-4139-4e96-60b32ffb3ad3
+    right_up_arm_JNT: !<reference> fbf4e256-0b4c-4ce3-44b9-38651ddb9f17
+    right_ear_04_JNT: !<reference> 47576419-46ab-4fa8-5b65-0055361739c9
+    left_knee_01_JNT: !<reference> 0c932da2-c99c-47ef-5c94-572aa60737ed
+    spine_03_JNT: !<reference> 70db086e-6276-469a-7c95-8c69c6754ed2
+    Hat1_GEO: !<reference> a70e8be9-b59a-4141-65b1-5c4cf9584691
+    left_jacket_03_JNT: !<reference> a88c2003-3bbd-4b59-5064-40d4be65e2d9
+    left_ear_04_JNT: !<reference> 7660e553-2894-43a2-50e1-b30a5b078b55
+    nose_GEO: !<reference> 88837090-392a-4108-76e4-aa59e3bb18dc
+    Dreamy_FOX_GEO_ALL_GRP: !<reference> a28aafa6-5853-4a14-6465-f06a9a3ee1a3
+    left_ear_02_JNT: !<reference> eaaf99c0-37ce-4414-6a54-318e3517dbe2
+    head_JNT: !<reference> 9bd701bd-9cb4-4065-5e62-e67d135086ab
+    right_clavicle_JNT: !<reference> 38525170-488f-40d9-7909-575f08198134
+    tail_06_JNT: !<reference> cabc18b1-d458-48ed-60c1-64cced325612
+    spine_03_JNT_2: !<reference> ea3dd462-d9b2-4c4d-66d5-a193b6f83cc5
+    head_GEO: !<reference> 6d21692f-a421-41ef-7c0b-55c549f70190
+    left_shoulder_JNT: !<reference> 6f7d7236-56ba-4f40-60ca-6e76b8f06dca
+    left_clavicle_JNT: !<reference> ba68a20a-3874-4c90-587a-1bdcf1ac2447
+    tail_02_JNT: !<reference> fcd6fc57-b27e-487b-7b03-bccd723317aa
+    nose_01_JNT: !<reference> 9c584870-7b14-4fbf-74b4-1415b7388b2e
+    nose_02_JNT: !<reference> d3f8b61a-b4cb-4554-7de8-5f697483620e
+    tail_08_JNT: !<reference> 42d3e2e9-d74c-4725-75ba-955cb0d684b9
+    spine_04_JNT: !<reference> a1ccbd30-bff3-4175-7758-99aea1120af3
+    spine_02_JNT: !<reference> c5b54557-e8dc-46bd-4313-38d2da8534a4
+    neck_JNT: !<reference> 82b2d8a6-512d-47e1-72a0-10e732384301
+    right_hoodie_top_JNT: !<reference> fde2bb62-eb21-4ce0-4a2b-775783b99980
+    Fox: !<reference> a4441023-6894-4b50-54db-970c2f3297b8
+    right_foot_JNT: !<reference> 4be19522-fff9-499b-6943-ecb9a84d90de
+    left_elbow_JNT: !<reference> b2981a2e-df0f-4e79-47b6-7d3c6f748ae3
+    hoodie_top_JNT: !<reference> f8867f2a-09d0-428e-7f34-8765a52d855d
+    left_forearm_JNT: !<reference> 148b516d-0337-4a27-485f-9cd47a9e4cae
+    left_hoodie_top_JNT: !<reference> bdb95dba-b75f-44ff-5c12-3eb6bdf7f7aa
+    left_ear_01_JNT: !<reference> 4229fe9a-1387-485e-530e-96cc4df6db10
+- !<SceneObject/cc076e32-547b-4cec-678a-eabece9a6f7b>
+  PrefabRemaps:
+    []
+  Name: right_ear_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 7.044999, y: 3.248330, z: 0.382236}
+    Rotation: {x: -178.868973, y: 5.641136, z: -157.907486}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f103bf3c-ceec-4395-7850-4f8e4bf86389
+  Components:
+    []
+- !<SceneObject/ce5cf2c5-0694-4d37-6e40-cc4a34f7d97c>
+  PrefabRemaps:
+    []
+  Name: tail_04_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.811005, y: -0.000000, z: 0.000000}
+    Rotation: {x: 2.475688, y: 5.431280, z: -5.627434}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 22563500-899e-41cb-5eea-388836f34a74
+  Components:
+    []
+- !<SceneObject/d258dc07-1905-4f5f-6699-fc8dd39c6e61>
+  PrefabRemaps:
+    []
+  Name: left_ear_04_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.445166, y: 0.055332, z: 0.015523}
+    Rotation: {x: 0.000000, y: 0.000000, z: -82.793938}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/d3f8b61a-b4cb-4554-7de8-5f697483620e>
+  PrefabRemaps:
+    []
+  Name: nose_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.260255, y: 0.036129, z: 0.000000}
+    Rotation: {x: 0.537316, y: 3.242310, z: 3.749612}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ddbc63e3-ba08-4440-4a6c-10509aee8846
+  Components:
+    []
+- !<SceneObject/d40b04e0-3cdf-45f8-4fd9-b5b3b2fcd2ee>
+  PrefabRemaps:
+    []
+  Name: spine_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.291767, y: 4.897032, z: -0.517349}
+    Rotation: {x: 14.696981, y: -9.498715, z: 88.622757}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c5b54557-e8dc-46bd-4313-38d2da8534a4
+    - !<own> 677074ac-03a6-4a53-70c2-e7b2f374673a
+    - !<own> 954a25eb-5a3c-4de0-40fa-5e2812cd3ba0
+    - !<own> 072a4678-3797-4d5e-4312-43f3ed8373b2
+    - !<own> a88c2003-3bbd-4b59-5064-40d4be65e2d9
+    - !<own> 1036243b-395e-4739-67e2-e855f0cb8514
+    - !<own> 74d8946e-cd61-495c-556b-99d91265c3e9
+    - !<own> a120ae9e-f1d7-4a7a-56b9-67749cfa099e
+    - !<own> 50f43df0-7ee4-4666-5ac5-a9f135a6b40f
+    - !<own> d7814937-68f8-4252-486e-da20e92f9ef2
+  Components:
+    []
+- !<SceneObject/d41a9383-7e76-4a63-6305-2b59bafc4049>
+  PrefabRemaps:
+    []
+  Name: left_leg_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.963136, y: 0.000000, z: 0.000000}
+    Rotation: {x: -9.783252, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0c932da2-c99c-47ef-5c94-572aa60737ed
+  Components:
+    []
+- !<RenderMeshVisual/d5351988-9a33-4629-50ba-15811b0bcdc9>
+  PrefabRemaps:
+    []
+  Name: component_2
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 99868a8d-b337-4b16-adab-149339df4821
+  Mesh: !<reference> 4adabfde-5360-4224-9075-ee63ac39f5d3
+  Skin: !<reference> 123ab213-ece0-4990-5c5d-c7f6aab5a571
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<AssetImportMetadata/d62b77c8-f504-a0f6-afd7-3cba3d8d9bed>
+  ImportedAssetIds:
+    NativePackageDescriptor: !<reference> ec36f59f-6009-404a-8b53-d28b529d147a
+  ImporterName: NativePackageDescriptorImporter
+  PrimaryAsset: !<reference> ec36f59f-6009-404a-8b53-d28b529d147a
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/d680156d-965d-415a-734b-2470e92d2cba>
+  PrefabRemaps:
+    []
+  Name: left_knee_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.850249, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0e3c9f7f-72fc-4ce2-6f8c-0fcc6cd634c7
+  Components:
+    []
+- !<SceneObject/d7814937-68f8-4252-486e-da20e92f9ef2>
+  PrefabRemaps:
+    []
+  Name: right_jacket_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.625060, y: 3.656546, z: -3.243695}
+    Rotation: {x: 172.493256, y: -0.000000, z: -89.972092}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/db96e9b5-1e53-4008-5db4-5cc7424fbd7f>
+  PrefabRemaps:
+    []
+  Name: left_hoodie_top_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 2.283807, y: -5.352471, z: 0.098233}
+    Rotation: {x: 1.066505, y: 1.041628, z: -89.956253}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/dc3eb0a9-6136-4620-70fc-d6a03469ad98>
+  PrefabRemaps:
+    []
+  Name: Dreamy_Fox_ROOT_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a5fd002d-9fea-44ea-67ce-2d37c0d24e51
+  Components:
+    []
+- !<SceneObject/dcd4496c-a9e0-4934-7f00-55140566826e>
+  PrefabRemaps:
+    []
+  Name: right_jacket_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.625060, y: 3.656546, z: -3.243695}
+    Rotation: {x: 172.493256, y: 0.000000, z: -89.972092}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/ddbc63e3-ba08-4440-4a6c-10509aee8846>
+  PrefabRemaps:
+    []
+  Name: nose_03_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.681116, y: 0.000000, z: 0.000000}
+    Rotation: {x: 20.556049, y: 90.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<ObjectPrefabAssetData/de3b05df-02cd-47c4-ba36-53aeddd42b2f>
+  Prototype: !<ObjectOwner/1904760f-5593-4fcb-9699-2d3ea6cda240>
+    PackagePath: ""
+    objects:
+      - !<own> 148ad95f-df3f-4983-6a1d-dbbd1cdb59d5
+- !<SceneObject/e2a9fc60-8069-4139-4e96-60b32ffb3ad3>
+  PrefabRemaps:
+    []
+  Name: Dreamy_Fox_ROOT_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d40b04e0-3cdf-45f8-4fd9-b5b3b2fcd2ee
+  Components:
+    []
+- !<RenderMeshVisual/e98474ef-c7a7-4223-4ba0-41662015c3b6>
+  PrefabRemaps:
+    []
+  Name: component_4
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 5a1fe799-664a-4710-876d-327beeab7d4a
+  Mesh: !<reference> 221d33a7-cd0b-49c6-837d-654c1f96bfaf
+  Skin: !<reference> cb82716c-cb4c-4e63-4ec0-cd20db666213
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/ea08d1d9-9836-4c48-5985-2557bdc616fa>
+  PrefabRemaps:
+    []
+  Name: component_8
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 4148f536-a597-4bff-91b0-5b7f9ff28f34
+  Mesh: !<reference> 1ab61ee1-1d44-4f40-a054-91ccf85be909
+  Skin: !<reference> 123ab213-ece0-4990-5c5d-c7f6aab5a571
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/ea3dd462-d9b2-4c4d-66d5-a193b6f83cc5>
+  PrefabRemaps:
+    []
+  Name: spine_03_JNT_2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.393337, y: -0.000000, z: -0.000000}
+    Rotation: {x: 0.405942, y: 2.413218, z: 0.022171}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a1ccbd30-bff3-4175-7758-99aea1120af3
+  Components:
+    []
+- !<SceneObject/eaaf99c0-37ce-4414-6a54-318e3517dbe2>
+  PrefabRemaps:
+    []
+  Name: left_ear_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 2.513342, y: -0.000000, z: 0.000000}
+    Rotation: {x: 0.685467, y: -3.598912, z: 10.985112}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ae4f1bc8-b45a-49ff-532e-a5ec9af47869
+  Components:
+    []
+- !<SceneObject/eddf522e-2271-42fb-7e65-4ced0f739ac2>
+  PrefabRemaps:
+    []
+  Name: nose_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.455047, y: -0.000000, z: 4.251815}
+    Rotation: {x: -84.034721, y: -78.641418, z: -5.995573}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f9ef67f6-6a47-46a8-4ed3-517409412fd4
+  Components:
+    []
+- !<SceneObject/f09fddae-1bac-4f91-6c81-b7b333748353>
+  PrefabRemaps:
+    []
+  Name: left_leg_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.963136, y: 0.000000, z: 0.000000}
+    Rotation: {x: -9.783253, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 39e97541-15c0-4885-7a82-d49d67086b89
+  Components:
+    []
+- !<SceneObject/f103bf3c-ceec-4395-7850-4f8e4bf86389>
+  PrefabRemaps:
+    []
+  Name: right_ear_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -2.513352, y: 0.000001, z: -0.000000}
+    Rotation: {x: -0.568501, y: -6.994195, z: 11.422152}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c50e8bd8-ea49-4984-7160-9edd05313d03
+  Components:
+    []
+- !<SceneObject/f3c5313a-49da-466d-4ec6-52cf540f2473>
+  PrefabRemaps:
+    []
+  Name: Jacket_GEO
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 98fde2d2-d924-4e61-7006-47b069e72382
+- !<SceneObject/f8867f2a-09d0-428e-7f34-8765a52d855d>
+  PrefabRemaps:
+    []
+  Name: hoodie_top_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 8.325761, y: -0.015119, z: 2.862144}
+    Rotation: {x: 0.324232, y: 0.374192, z: -89.991325}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/f9ef67f6-6a47-46a8-4ed3-517409412fd4>
+  PrefabRemaps:
+    []
+  Name: nose_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.260255, y: 0.036129, z: 0.000000}
+    Rotation: {x: 0.537316, y: 3.242310, z: 3.749612}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9503962f-a0ea-4c70-43fe-483dc1611df0
+  Components:
+    []
+- !<SceneObject/fac3e714-9b45-49c3-5799-4ff8c571ea5d>
+  PrefabRemaps:
+    []
+  Name: front_jacket_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.234174, y: -0.000114, z: 3.865570}
+    Rotation: {x: -7.506743, y: -0.000000, z: -89.972092}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/fafcdb4e-104d-4766-6216-428aa08cfbb5>
+  PrefabRemaps:
+    []
+  Name: tail_04_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.811005, y: -0.000000, z: 0.000000}
+    Rotation: {x: 2.475688, y: 5.431280, z: -5.627434}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 26197531-2a52-4a5a-6116-a9fc9e4507dc
+  Components:
+    []
+- !<SceneObject/fbbcc9ac-e151-4ca2-711c-26080d069a4f>
+  PrefabRemaps:
+    []
+  Name: left_clavicle_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.715343, y: -2.392349, z: -0.060550}
+    Rotation: {x: -0.181750, y: 26.482431, z: -101.628159}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ad56b269-59e3-4296-6634-07e040878036
+  Components:
+    []
+- !<SceneObject/fbd6982e-0021-4787-549a-2e96283f0310>
+  PrefabRemaps:
+    []
+  Name: tail_11_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.814297, y: -0.000000, z: -0.000000}
+    Rotation: {x: 2.742825, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/fbf4e256-0b4c-4ce3-44b9-38651ddb9f17>
+  PrefabRemaps:
+    []
+  Name: right_up_arm_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.970105, y: 0.000000, z: 0.000000}
+    Rotation: {x: 6.732056, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 5566d9e4-e164-43d4-6a2d-4bf09348dac8
+  Components:
+    []
+- !<SceneObject/fcd6fc57-b27e-487b-7b03-bccd723317aa>
+  PrefabRemaps:
+    []
+  Name: tail_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.813994, y: -0.000000, z: 0.000000}
+    Rotation: {x: 3.893368, y: 5.812644, z: 22.374586}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 693a1c1c-631b-4a89-42e7-7a82a985c8f6
+  Components:
+    []
+- !<SceneObject/fdc44c3c-2d13-41c7-4f0d-3926e927cced>
+  PrefabRemaps:
+    []
+  Name: right_knee_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.946911, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 28.797979, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 2d724539-0f09-4c57-61c1-6da87b79f10c
+  Components:
+    []
+- !<SceneObject/fde2bb62-eb21-4ce0-4a2b-775783b99980>
+  PrefabRemaps:
+    []
+  Name: right_hoodie_top_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 2.260596, y: 5.338629, z: 0.389500}
+    Rotation: {x: -178.039154, y: 1.732079, z: -89.918823}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/ff048c2b-22c2-4323-6cf7-e9e941835e54>
+  PrefabRemaps:
+    []
+  Name: Hat1_GEO
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b04d55f4-5621-40c9-6288-3b5bfef82d5b
+- !<SceneObject/ff69920e-622c-4cea-4361-e7c878522056>
+  PrefabRemaps:
+    []
+  Name: left_jacket_03_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.855859, y: -5.568525, z: -0.466249}
+    Rotation: {x: -7.506743, y: -0.000000, z: -89.972092}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []

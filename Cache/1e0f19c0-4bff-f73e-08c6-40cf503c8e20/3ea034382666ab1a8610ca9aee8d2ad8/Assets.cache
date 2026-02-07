@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    43b70f57-f3d3-4740-83dd-07ae6453a563: 1e0f19c0-4bff-f73e-08c6-40cf503c8e20/3ea034382666ab1a8610ca9aee8d2ad8/Data/red_panda_base.png
+  Assets:
+    - !<FileTexture/43b70f57-f3d3-4740-83dd-07ae6453a563>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1024
+        Height: 1024
+  SourceHash: 3ea034382666ab1a8610ca9aee8d2ad8
+  FileHash: b8923c875484bb18bd7e951048f06e1c
+  NativePackageItems:
+    []

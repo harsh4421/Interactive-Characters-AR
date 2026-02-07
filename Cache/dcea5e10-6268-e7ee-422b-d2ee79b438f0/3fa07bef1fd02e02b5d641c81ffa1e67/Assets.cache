@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    d46e973a-be19-48bf-ae15-5bbe3e33f6de: dcea5e10-6268-e7ee-422b-d2ee79b438f0/3fa07bef1fd02e02b5d641c81ffa1e67/Data/red_panda_param.png
+  Assets:
+    - !<FileTexture/d46e973a-be19-48bf-ae15-5bbe3e33f6de>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1024
+        Height: 1024
+  SourceHash: 3fa07bef1fd02e02b5d641c81ffa1e67
+  FileHash: 55b5672a226bd6e60fe70e673387e8bd
+  NativePackageItems:
+    []
